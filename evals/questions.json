@@ -1,0 +1,261 @@
+{
+  "questions": [
+    {
+      "question_id": "D01",
+      "question": "What types of care does Medicare Part A help cover?",
+      "question_type": "direct_factual",
+      "split": "test",
+      "gold_pages": [9],
+      "evidence_quotes": [
+        "Helps cover:\n• Inpatient care in hospitals\n• Skilled nursing facility care\n• Hospice care\n• Home health care"
+      ]
+    },
+    {
+      "question_id": "D02",
+      "question": "Which services are covered under Medicare Part B?",
+      "question_type": "direct_factual",
+      "split": "test",
+      "gold_pages": [32],
+      "evidence_quotes": [
+        "Medicare Part B (Medical Insurance) helps cover medically necessary doctor’s services, outpatient care, some home health services, durable medical equipment, mental health services, limited outpatient prescription drugs, and other medical services."
+      ]
+    },
+    {
+      "question_id": "D03",
+      "question": "What is a Medicare Advantage Plan?",
+      "question_type": "direct_factual",
+      "split": "test",
+      "gold_pages": [65],
+      "evidence_quotes": [
+        "A Medicare Advantage Plan is another way to get your Medicare Part A and Part B coverage. Medicare Advantage Plans are Medicare-approved plans offered by private companies and must follow rules set by Medicare."
+      ]
+    },
+    {
+      "question_id": "D04",
+      "question": "How does the handbook define a deductible?",
+      "question_type": "direct_factual",
+      "split": "test",
+      "gold_pages": [120, 62],
+      "evidence_quotes": [
+        "The amount you must pay for health care or prescriptions before Original Medicare, your Medicare Advantage Plan, your Medicare drug plan, or your other insurance begins to pay."
+      ]
+    },
+    {
+      "question_id": "D05",
+      "question": "What is the purpose of the Extra Help program?",
+      "question_type": "direct_factual",
+      "split": "test",
+      "gold_pages": [120, 96],
+      "evidence_quotes": [
+        "A Medicare program to help people with limited income and resources pay Medicare prescription drug program costs, like premiums, deductibles, and coinsurance."
+      ]
+    },
+    {
+      "question_id": "P01",
+      "question": "During which part of the year can someone change their Medicare drug plan?",
+      "question_type": "paraphrased",
+      "split": "test",
+      "gold_pages": [84],
+      "evidence_quotes": [
+        "From October 15 – December 7 each year, you can join, switch, or drop a plan."
+      ]
+    },
+    {
+      "question_id": "P02",
+      "question": "How much time does someone generally have around their 65th birthday to enroll in Medicare for the first time?",
+      "question_type": "paraphrased",
+      "split": "test",
+      "gold_pages": [17],
+      "evidence_quotes": [
+        "Generally, you can first sign up for Part A and/or Part B during the 7-month period that begins 3 months before the month you turn 65 and ends 3 months after the month you turn 65."
+      ]
+    },
+    {
+      "question_id": "P03",
+      "question": "What can a person do if Medicare or their plan refuses to cover a service they believe should be covered?",
+      "question_type": "paraphrased",
+      "split": "test",
+      "gold_pages": [102, 101],
+      "evidence_quotes": [
+        "An appeal is the action you can take if you disagree with a coverage or payment decision by Medicare or your Medicare plan."
+      ]
+    },
+    {
+      "question_id": "P04",
+      "question": "If someone delays Medicare because they have health insurance through their current job, how long after that coverage ends can they generally enroll without a late penalty?",
+      "question_type": "paraphrased",
+      "split": "test",
+      "gold_pages": [17],
+      "evidence_quotes": [
+        "During the 8-month period that begins the month after the employment ends or the coverage ends, whichever happens first"
+      ]
+    },
+    {
+      "question_id": "P05",
+      "question": "Can people request an electronic copy of their personal health records, and how long might the response take?",
+      "question_type": "paraphrased",
+      "split": "test",
+      "gold_pages": [106],
+      "evidence_quotes": [
+        "You have the right to get your information in a timely manner, but it may take up to 30 days to get a response."
+      ]
+    },
+    {
+      "question_id": "E01",
+      "question": "What conditions must someone meet to join a Medicare Advantage Plan?",
+      "question_type": "eligibility",
+      "split": "test",
+      "gold_pages": [67],
+      "evidence_quotes": [
+        "Have Part A and Part B.",
+        "Live in the plan’s service area.",
+        "Be either a U.S. citizen or U.S. national, a lawful permanent resident (green card holder), a Cuban-Haitian entrant, or lawfully living in the U.S. as a Compact of Free Association (COFA) migrant."
+      ]
+    },
+    {
+      "question_id": "E02",
+      "question": "What income and resource limits does the handbook give for a single person to qualify for Extra Help in 2026?",
+      "question_type": "eligibility",
+      "split": "test",
+      "gold_pages": [96],
+      "evidence_quotes": [
+        "less than $23,940",
+        "less than $18,090"
+      ]
+    },
+    {
+      "question_id": "E03",
+      "question": "Who automatically qualifies for Extra Help without needing to apply?",
+      "question_type": "eligibility",
+      "split": "test",
+      "gold_pages": [97],
+      "evidence_quotes": [
+        "You qualify automatically for Extra Help if you have Medicare and meet any of these conditions:",
+        "You have full Medicaid coverage.",
+        "You get help from your state Medicaid program to pay Part B premiums and other Medicare costs (pages 95–96).",
+        "You get Supplemental Security Income (SSI) benefits."
+      ]
+    },
+    {
+      "question_id": "E04",
+      "question": "Can someone who has health coverage through their own or a spouse's current employment qualify for a Special Enrollment Period?",
+      "question_type": "eligibility",
+      "split": "test",
+      "gold_pages": [17],
+      "evidence_quotes": [
+        "because you have group health plan coverage based on current employment (your own, a spouse’s, or a family member’s if you have a disability)"
+      ]
+    },
+    {
+      "question_id": "E05",
+      "question": "Does a person with End-Stage Renal Disease who wants Medicare need to enroll themselves?",
+      "question_type": "eligibility",
+      "split": "test",
+      "gold_pages": [16],
+      "evidence_quotes": [
+        "If you have End-Stage Renal Disease (ESRD) and want Medicare, you’ll need to sign up for it."
+      ]
+    },
+    {
+      "question_id": "C01",
+      "question": "Under Original Medicare, what does a person generally pay for Part B services after meeting the deductible?",
+      "question_type": "costs_coverage",
+      "split": "test",
+      "gold_pages": [32],
+      "evidence_quotes": [
+        "After you meet your deductible, Medicare will pay its share and you typically pay 20% of the Medicare-approved amount"
+      ]
+    },
+    {
+      "question_id": "C02",
+      "question": "When can someone receive Part A coverage without paying a monthly premium?",
+      "question_type": "costs_coverage",
+      "split": "test",
+      "gold_pages": [22],
+      "evidence_quotes": [
+        "You usually don’t pay a monthly premium for Part A coverage if you or your spouse paid Medicare taxes while working for a certain amount of time."
+      ]
+    },
+    {
+      "question_id": "C03",
+      "question": "What standard monthly Part B premium amount does the handbook list for 2026?",
+      "question_type": "costs_coverage",
+      "split": "test",
+      "gold_pages": [23],
+      "evidence_quotes": [
+        "The standard Part B premium amount in 2026 is $202.90."
+      ]
+    },
+    {
+      "question_id": "C04",
+      "question": "For people who qualify for Extra Help, what are the maximum 2027 costs listed for generic and brand-name prescriptions?",
+      "question_type": "costs_coverage",
+      "split": "test",
+      "gold_pages": [97],
+      "evidence_quotes": [
+        "In 2027, drug costs for people who qualify will generally be no more than $5.80 for each generic drug and $14.40 for each brand-name drug you fill at one of your plan’s participating pharmacies."
+      ]
+    },
+    {
+      "question_id": "C05",
+      "question": "What is the late enrollment penalty for someone who must buy Part A but does not enroll when first eligible?",
+      "question_type": "costs_coverage",
+      "split": "test",
+      "gold_pages": [23],
+      "evidence_quotes": [
+        "your monthly premium may go up 10%. You’ll have to pay the higher premium for twice the number of years you could have had Part A but didn’t sign up."
+      ]
+    },
+    {
+      "question_id": "R01",
+      "question": "What steps should someone with Original Medicare follow to appeal a decision shown on their Medicare Summary Notice?",
+      "question_type": "procedures_rights",
+      "split": "test",
+      "gold_pages": [103],
+      "evidence_quotes": [
+        "Circle the item(s) on the MSN you disagree with. Write an explanation of why you disagree with the decision.",
+        "Send the MSN, or a copy, to the company that handles bills for Medicare (Medicare Administrative Contractor) listed on the MSN."
+      ]
+    },
+    {
+      "question_id": "R02",
+      "question": "What can someone do if they believe their Medicare-covered hospital or facility services are ending too early?",
+      "question_type": "procedures_rights",
+      "split": "test",
+      "gold_pages": [104],
+      "evidence_quotes": [
+        "you can ask for a fast appeal (also known as an “immediate appeal” or an “expedited appeal”)."
+      ]
+    },
+    {
+      "question_id": "R03",
+      "question": "What can a person do if their Medicare drug plan does not cover a medicine prescribed by their doctor?",
+      "question_type": "procedures_rights",
+      "split": "test",
+      "gold_pages": [103, 104],
+      "evidence_quotes": [
+        "Ask for an exception if you or your prescriber (your doctor or other health care provider who’s legally allowed to write prescriptions) believe you need a drug that isn’t on your plan’s list of covered drugs (formulary)."
+      ]
+    },
+    {
+      "question_id": "R04",
+      "question": "If a provider gives someone an Advance Beneficiary Notice of Non-coverage, what does signing it mean?",
+      "question_type": "procedures_rights",
+      "split": "test",
+      "gold_pages": [105],
+      "evidence_quotes": [
+        "If you choose to get the items or services listed on the notice, you’re agreeing to pay if Medicare doesn’t."
+      ]
+    },
+    {
+      "question_id": "R05",
+      "question": "Who can someone appoint to help them file a Medicare appeal?",
+      "question_type": "procedures_rights",
+      "split": "test",
+      "gold_pages": [104],
+      "evidence_quotes": [
+        "They can be a family member, friend, advocate, attorney, financial advisor, doctor, or someone else to act on your behalf."
+      ]
+    }
+  ]
+}

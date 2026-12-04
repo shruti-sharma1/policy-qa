@@ -1,0 +1,19 @@
+<CodeBlock language="gitignore" editable>
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+#Data and generated files
+data/pdfs/
+data/extracted/
+data/chunks/
+data/embeddings/
+evals/results/
+#Secrets
+.env
+.env.*
+#IDE
+.vscode/
+</CodeBlock>
